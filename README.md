@@ -44,6 +44,10 @@ The comparator compares two 4-bit binary numbers and determines whether the firs
 
 The design is verified using a Verilog testbench with different input combinations to check all three comparison conditions.
 
+##Expected waveform
+<img width="1882" height="427" alt="image" src="https://github.com/user-attachments/assets/c4042153-a83e-4232-9be9-5414bef3f88e" />
+
+
 ## How to Run
 
 1. Open [EDA Playground](https://www.edaplayground.com/).
